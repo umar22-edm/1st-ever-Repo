@@ -15,7 +15,9 @@ I joined Hitachi Rail four years ago as an apprentice straight after my A-levels
 ## Examples of my first code 
 
   print("Hello, everyone!")
+  
   print("Welcome to the most basic GitHub repo!")
 
+<img height="250px" src="https://media4.giphy.com/media/v1.Y2lkPWZjZGU1NDk1MWZkaXZ6bTM4cTRwOGNzY2pnaWFlMDI3Z205MGZweTY3bGxtazM3YyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/faNZv0C1kn8TV5dYpS/giphy.gif" width="250px" itemtype="http://schema.skype.com/Giphy" key="gif_0">
   
 **I hope you enjoyed knowing a bit about me and visiting my first GitHub Repo. Thank you!**
