@@ -13,9 +13,9 @@ I joined Hitachi Rail four years ago as an apprentice straight after my A-levels
 - Spending time with Family and Friends
 
 '''bash
-Smile face 
-Smile face add
-Smile face commit -m "Happy me"
+git status
+git add
+git commit commit -m "My first commit"
 '''
 
 **I hope you enjoyed knowing a bit about me and visiting my first GitHub Repo. Thank you!**
