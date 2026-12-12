@@ -12,10 +12,10 @@ I joined Hitachi Rail four years ago as an apprentice straight after my A-levels
 - Developing knowledge on future technology
 - Spending time with Family and Friends
 
-'''bash
-git status
-git add
-git commit commit -m "My first commit"
-'''
+## Examples of my first code 
 
+  print("Hello, everyone!")
+  print("Welcome to the most basic GitHub repo!")
+
+  
 **I hope you enjoyed knowing a bit about me and visiting my first GitHub Repo. Thank you!**
