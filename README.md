@@ -28,7 +28,7 @@ GitHub add .
 GitHub commit -m "My first commit"
 ```
 
-[GitHub Link] (https://github.com/umar22-edm/1st-ever-Repo)
+ [GitHub Repo](https://github.com/umar22-edm/1st-ever-Repo)
   
 **I hope you enjoyed knowing a bit about me and visiting my first GitHub Repo. Thank you!**
 
